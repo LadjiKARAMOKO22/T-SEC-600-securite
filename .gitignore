@@ -1,0 +1,20 @@
+# Environnements
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Wordlists volumineuses téléchargées (ne pas commit rockyou.txt etc., trop lourd)
+recon/**/*.txt.bak
+loot/wordlists/
+
+# Fichiers temporaires d'outils
+*.tmp
+*.swp
+nmap_*.xml.tmp
+*:Zone.Identifier
