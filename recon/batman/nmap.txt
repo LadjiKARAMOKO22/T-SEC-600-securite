@@ -1,0 +1,66 @@
+# Nmap 7.94SVN scan initiated Sun Aug 30 02:35:44 2026 as: nmap -Pn -sV -sC -p- -oN recon/batman/nmap.txt 10.10.0.2
+Nmap scan report for 10.10.0.2
+Host is up (0.039s latency).
+Not shown: 65532 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+21/tcp   open  ftp     vsftpd 3.0.5
+| ftp-syst: 
+|   STAT: 
+| FTP server status:
+|      Connected to ::ffff:10.8.0.115
+|      Logged in as ftp
+|      TYPE: ASCII
+|      No session bandwidth limit
+|      Session timeout in seconds is 300
+|      Control connection is plain text
+|      Data connections will be plain text
+|      At session startup, client count was 4
+|      vsFTPd 3.0.5 - secure, fast, stable
+|_End of status
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+| -rwxr-xr-x    1 0        0            1115 Jul 23 13:42 alert.py
+|_drwxrwxrwx    1 0        0            4096 Jul 23 13:42 logs [NSE: writeable]
+22/tcp   open  ssh     OpenSSH 10.0p2 Debian 7+deb13u4 (protocol 2.0)
+3000/tcp open  ppp?
+| fingerprint-strings: 
+|   DNSStatusRequestTCP, DNSVersionBindReqTCP, FourOhFourRequest, GenericLines, GetRequest, HTTPOptions, Help, RTSPRequest, X11Probe: 
+|     Gotham Hotline: Identify yourself.
+|     Unauthorized signal. Transmission terminated.
+|   Kerberos, NCP, NULL, RPCCheck, SMBProgNeg, SSLSessionReq, TLSSessionReq, TerminalServerCookie: 
+|_    Gotham Hotline: Identify yourself.
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port3000-TCP:V=7.94SVN%I=7%D=8/30%Time=6A937AFB%P=x86_64-pc-linux-gnu%r
+SF:(NULL,2B,"\xf0\x9f\xa6\x87\x20Gotham\x20Hotline:\x20Identify\x20yoursel
+SF:f\.\n\$>\x20")%r(GenericLines,59,"\xf0\x9f\xa6\x87\x20Gotham\x20Hotline
+SF::\x20Identify\x20yourself\.\n\$>\x20Unauthorized\x20signal\.\x20Transmi
+SF:ssion\x20terminated\.\n")%r(GetRequest,59,"\xf0\x9f\xa6\x87\x20Gotham\x
+SF:20Hotline:\x20Identify\x20yourself\.\n\$>\x20Unauthorized\x20signal\.\x
+SF:20Transmission\x20terminated\.\n")%r(Help,59,"\xf0\x9f\xa6\x87\x20Gotha
+SF:m\x20Hotline:\x20Identify\x20yourself\.\n\$>\x20Unauthorized\x20signal\
+SF:.\x20Transmission\x20terminated\.\n")%r(NCP,2B,"\xf0\x9f\xa6\x87\x20Got
+SF:ham\x20Hotline:\x20Identify\x20yourself\.\n\$>\x20")%r(HTTPOptions,59,"
+SF:\xf0\x9f\xa6\x87\x20Gotham\x20Hotline:\x20Identify\x20yourself\.\n\$>\x
+SF:20Unauthorized\x20signal\.\x20Transmission\x20terminated\.\n")%r(RTSPRe
+SF:quest,59,"\xf0\x9f\xa6\x87\x20Gotham\x20Hotline:\x20Identify\x20yoursel
+SF:f\.\n\$>\x20Unauthorized\x20signal\.\x20Transmission\x20terminated\.\n"
+SF:)%r(RPCCheck,2B,"\xf0\x9f\xa6\x87\x20Gotham\x20Hotline:\x20Identify\x20
+SF:yourself\.\n\$>\x20")%r(DNSVersionBindReqTCP,59,"\xf0\x9f\xa6\x87\x20Go
+SF:tham\x20Hotline:\x20Identify\x20yourself\.\n\$>\x20Unauthorized\x20sign
+SF:al\.\x20Transmission\x20terminated\.\n")%r(DNSStatusRequestTCP,59,"\xf0
+SF:\x9f\xa6\x87\x20Gotham\x20Hotline:\x20Identify\x20yourself\.\n\$>\x20Un
+SF:authorized\x20signal\.\x20Transmission\x20terminated\.\n")%r(SSLSession
+SF:Req,2B,"\xf0\x9f\xa6\x87\x20Gotham\x20Hotline:\x20Identify\x20yourself\
+SF:.\n\$>\x20")%r(TerminalServerCookie,2B,"\xf0\x9f\xa6\x87\x20Gotham\x20H
+SF:otline:\x20Identify\x20yourself\.\n\$>\x20")%r(TLSSessionReq,2B,"\xf0\x
+SF:9f\xa6\x87\x20Gotham\x20Hotline:\x20Identify\x20yourself\.\n\$>\x20")%r
+SF:(Kerberos,2B,"\xf0\x9f\xa6\x87\x20Gotham\x20Hotline:\x20Identify\x20you
+SF:rself\.\n\$>\x20")%r(SMBProgNeg,2B,"\xf0\x9f\xa6\x87\x20Gotham\x20Hotli
+SF:ne:\x20Identify\x20yourself\.\n\$>\x20")%r(X11Probe,59,"\xf0\x9f\xa6\x8
+SF:7\x20Gotham\x20Hotline:\x20Identify\x20yourself\.\n\$>\x20Unauthorized\
+SF:x20signal\.\x20Transmission\x20terminated\.\n")%r(FourOhFourRequest,59,
+SF:"\xf0\x9f\xa6\x87\x20Gotham\x20Hotline:\x20Identify\x20yourself\.\n\$>\
+SF:x20Unauthorized\x20signal\.\x20Transmission\x20terminated\.\n");
+Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Aug 30 02:37:19 2026 -- 1 IP address (1 host up) scanned in 95.27 seconds
